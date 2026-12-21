@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "EMPTY",
+      "properties": {
+        "name": "Brak granicy",
+        "fillColor": "#FFFFFF",
+        "fillOpacity": 0,
+        "strokeColor": "#FFFFFF",
+        "strokeWidth": 0,
+        "strokeOpacity": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [19.000000, 52.000000],
+            [19.000001, 52.000000],
+            [19.000001, 52.000001],
+            [19.000000, 52.000001],
+            [19.000000, 52.000000]
+          ]
+        ]
+      }
+    }
+  ]
+}
